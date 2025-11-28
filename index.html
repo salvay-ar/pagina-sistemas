@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instituto Técnico Renault - Control de Asistencia</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    Header Superior
+    <header class="main-header">
+      <div class="header-content">
+        <div class="logo-container">
+          <img
+            src="logo-pie.png"
+            alt="Instituto Técnico Renault Logo"
+            class="logo"
+          />
+        </div>
+        <nav class="header-nav">
+          <a href="#" class="nav-link active">REGISTRO</a>
+          <a href="#" class="nav-link">ALUMNOS</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="main-container">
+      Nav Lateral
+      <aside class="sidebar">
+                  <div class="scrollbar">
+            <div class="scroll-thumb"></div>
+          </div>
+
+        <button class="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="sidebar-content">
+
+          <h2 class="sidebar-title">CURSOS</h2>
+          <nav class="courses-nav">
+            <button class="course-btn" data-course="1ER AÑO A">
+              1ER AÑO A
+            </button>
+            <button class="course-btn" data-course="1ER AÑO B">
+              1ER AÑO B
+            </button>
+            <button class="course-btn active" data-course="2DO AÑO A">
+              2DO AÑO A
+            </button>
+            <button class="course-btn" data-course="2DO AÑO B">
+              2DO AÑO B
+            </button>
+            <button class="course-btn" data-course="3ER AÑO A">
+              3ER AÑO A
+            </button>
+            <button class="course-btn" data-course="3ER AÑO B">
+              3ER AÑO B
+            </button>
+            <button class="course-btn" data-course="4TO AÑO M">
+              4TO AÑO M
+            </button>
+            <button class="course-btn" data-course="4TO AÑO P">
+              4TO AÑO P
+            </button>
+            <button class="course-btn" data-course="5TO AÑO M">
+              5TO AÑO M
+            </button>
+            <button class="course-btn" data-course="5TO AÑO P">
+              5TO AÑO P
+            </button>
+            <button class="course-btn" data-course="6TO AÑO M">
+              6TO AÑO M
+            </button>
+            <button class="course-btn" data-course="6TO AÑO P">
+              6TO AÑO P
+            </button>
+            <button class="course-btn" data-course="7MO AÑO M">
+              7MO AÑO M
+            </button>
+            <button class="course-btn" data-course="7MO AÑO P">
+              7MO AÑO P
+            </button>
+          </nav>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <div class="content-header">
+          <div class="title-section">
+            <h1 class="institute-name">INSTITUTO TÉCNICO RENAULT</h1>
+            <h2 class="page-title">Control de Asistencia Institucional</h2>
+          </div>
+          <div class="course-display" id="currentCourse">2DO A</div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="total-counter">
+            TOTAL PRESENTES: <span id="totalPresent">0</span>
+          </div>
+          <div class="date-selector">
+            <label
+              >DÍA:
+              <input type="number" id="dayInput" min="1" max="31" value="3" />
+            </label>
+            <label
+              >MES:
+              <input
+                type="number"
+                id="monthInput"
+                min="1"
+                max="12"
+                value="10"
+              />
+            </label>
+            <label
+              >AÑO:
+              <input
+                type="number"
+                id="yearInput"
+                min="2020"
+                max="2030"
+                value="2025"
+              />
+            </label>
+          </div>
+        </div>
+
+        <div class="table-container">
+          <table class="attendance-table" id="attendanceTable">
+            <thead>
+              <tr>
+                <th>DNI</th>
+                <th>NOMBRE Y APELLIDO</th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th>5</th>
+                <th>6</th>
+                <th>7</th>
+                <th>8</th>
+                <th>9</th>
+                <th>10</th>
+                <th>11</th>
+                <th>12</th>
+                <th>13</th>
+              </tr>
+            </thead>
+            <tbody id="attendanceBody"></tbody>
+          </table>
+        </div>
+
+        <div class="legend">
+          <div class="legend-item">
+            <div class="legend-box present"></div>
+            <span>PRESENTE</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-box absent"></div>
+            <span>AUSENTE</span>
+          </div>
+        </div>
+
+        <div class="footer-controls">
+          <div class="timestamp" id="timestamp"></div>
+          <button class="save-btn" id="saveBtn">GUARDAR</button>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
